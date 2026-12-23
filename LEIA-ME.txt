@@ -1,0 +1,8 @@
+PRESENTE PARA A MINHA DIGNISSIMA
+
+1. Extraia a pasta presente_dignissima do ZIP.
+2. Mantenha o arquivo index.html e a pasta assets juntos.
+3. Abra index.html no navegador.
+
+A música está em assets/ceu-laranja.mp3. Não mova o MP3 para fora dessa pasta.
+Para publicar o site, envie o index.html e a pasta assets mantendo essa estrutura.
